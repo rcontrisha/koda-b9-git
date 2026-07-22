@@ -1,3 +1,3 @@
-function kegunaan() {
-  console.log('Ini juga adalah fungsi');
+function fungsi() {
+  console.log('Ini adalah fungsi');
 }
