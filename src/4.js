@@ -1,1 +1,3 @@
-// Fitur 4 nih
+function fungsi() {
+  console.log('Ini adalah fungsi');
+}
